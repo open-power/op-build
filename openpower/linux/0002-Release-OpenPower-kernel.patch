@@ -13,8 +13,8 @@ diff --git a/Makefile b/Makefile
 +++ b/Makefile
 @@ -2,7 +2,7 @@
  VERSION = 6
- PATCHLEVEL = 12
- SUBLEVEL = 87
+ PATCHLEVEL = 18
+ SUBLEVEL = 70
 -EXTRAVERSION =
 +EXTRAVERSION = -openpower1
  NAME = Baby Opossum Posse

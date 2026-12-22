@@ -16,7 +16,7 @@ Signed-off-by: Joel Stanley <joel@jms.id.au>
 diff --git a/drivers/usb/host/xhci.c b/drivers/usb/host/xhci.c
 --- a/drivers/usb/host/xhci.c
 +++ b/drivers/usb/host/xhci.c
-@@ -1101,6 +1101,9 @@ void xhci_shutdown(struct usb_hcd *hcd)
+@@ -800,6 +800,9 @@ void xhci_shutdown(struct usb_hcd *hcd)
  	xhci_dbg_trace(xhci, trace_xhci_dbg_init,
  			"xhci_shutdown completed - status = %x",
  			readl(&xhci->op_regs->status));
