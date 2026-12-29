@@ -69,6 +69,7 @@ a handful of other packages (see below).
           "perl(YAML)" "perl(XML::SAX)" "perl(Fatal)" "perl(Thread::Queue)" \
           "perl(Env)" "perl(XML::LibXML)" "perl(Digest::SHA1)" "perl(ExtUtils::MakeMaker)" \
           "perl(FindBin)" "perl(English)" "perl(Time::localtime)" "perl(open)" \
+          "perl(IPC::Cmd)" \
           libxml2-devel which wget unzip tar cpio python bzip2 bc findutils ncurses-devel \
           openssl-devel make libxslt vim-common lzo-devel python2 rsync hostname
 
