@@ -17,6 +17,7 @@ PPE42_GCC_BIN = $(HOST_DIR)/$(PPE42_TOOLCHAIN_BIN)
 
 define HOST_PPE42_GCC_BUILD_CMDS
         cd $(@D) && \
+        LDFLAGS="$(HOST_LDFLAGS)" \
         ./configure --prefix=$(PPE42_GCC_DIR) \
                     --exec-prefix=$(PPE42_GCC_BIN) \
                     --target=powerpc-eabi \
